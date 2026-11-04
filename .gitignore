@@ -1,0 +1,7 @@
+out/
+hostkey
+hostkey.pub
+sshd_test.conf
+sshd.pid
+sshd.log
+.build-inner.sh
